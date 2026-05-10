@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "arcane",
+        "pack_format": 15,
+        "description": "Dawg lemme make my thing already",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

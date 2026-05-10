@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Skibidi Chase"
+    ],
+    "environment": "*",
+    "id": "arcane",
+    "version": "1.0.0",
+    "name": "Arcanes",
+    "description": "Dawg lemme make my thing already",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
